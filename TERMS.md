@@ -6,7 +6,7 @@ These terms cover the Vanity Market Discord bot ("the bot"), run by the owner of
 
 ## What the bot does
 
-The bot lets members list Call of Duty: Mobile accounts, search listings, and get the Discord username of the person who posted one. It doesn't take payments, hold money, or transfer accounts. Any deal is between the buyer and the seller, and we are not a party to it.
+The bot runs one shared market across every Discord server it has been added to. It lets members list Call of Duty: Mobile accounts, search listings, and get the Discord username of the person who posted one. It doesn't take payments, hold money, or transfer accounts. Any deal is between the buyer and the seller, and we are not a party to it.
 
 ## Risks you accept
 
@@ -28,7 +28,7 @@ You must meet Discord's minimum age for your country. If you are under 18, you n
 - Take the listing down once the account is sold or no longer available.
 - Don't try to recover an account after you have sold it.
 
-When you post a listing, you agree that staff can review it, that the bot can show it to members of the server, and that interested buyers can see your Discord username.
+When you post a listing, you agree that Vanity Market staff can review it, that the bot can show it in every server that has the bot, and that interested buyers can see your Discord username.
 
 ## Rules for everyone
 
@@ -36,7 +36,11 @@ Don't use the bot to scam, harass, spam or impersonate anyone, to trade stolen a
 
 ## Removing listings and access
 
-Staff can reject or take down any listing and can block anyone from the bot or the server, including for breaking these terms.
+Vanity Market staff can reject or take down any listing and can block anyone from the market, including for breaking these terms.
+
+## Other servers
+
+Servers that add the bot are run by their own owners, not by us. We are not responsible for what happens in them.
 
 ## No warranty
 
@@ -52,4 +56,4 @@ The bot is not affiliated with or endorsed by Discord, Activision, or anyone els
 
 ## Changes and contact
 
-We may update these terms and will change the date at the top when we do. Using the bot after a change means you accept the new terms. For questions or to report a listing, open a ticket in the Vanity Market server or message the server owner on Discord.
+We may update these terms and will change the date at the top when we do. Using the bot after a change means you accept the new terms. For questions or to report a listing, press Report on the listing, open a ticket in the Vanity Market server, or message the server owner on Discord.
