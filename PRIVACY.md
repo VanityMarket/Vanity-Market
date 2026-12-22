@@ -2,18 +2,22 @@
 
 Effective December 22, 2026
 
-This policy explains what the Vanity Market Discord bot ("the bot") collects and what happens to it. The bot is run by the owner of the Vanity Market server ("we").
+This policy explains what the Vanity Market Discord bot ("the bot") collects and what happens to it. The bot runs one shared market across every Discord server it has been added to. It is run by the owner of the Vanity Market server ("we").
 
 ## What we store
 
 **If you list an account:**
 
-- your Discord user ID and the ID of the server
+- your Discord user ID and the ID of the server you listed it from
 - the listing details: rank, price, legendary guns, mythics and any notes
 - the pictures you upload
 - when you posted it, and whether it is waiting, live, sold, rejected or removed
 
-**If a server admin sets up the bot:** the server ID and the ID of the review channel.
+**If a server admin sets up a channel:** the server ID, the channel ID, and the IDs of the market messages posted there.
+
+**If you are blocked for breaking the rules:** your Discord user ID.
+
+**If you report a listing:** your username, user ID and reason are sent to the staff review channel. The bot does not save them anywhere else.
 
 **If you only browse:** the bot does not save your searches or your user ID.
 
@@ -25,9 +29,9 @@ We use this information to review listings, show them to buyers, connect buyers 
 
 ## Who can see it
 
-- **Staff** see each new listing, its pictures and the seller's username in a private review channel.
-- **Server members** can see approved listings and their pictures. Anyone who presses "Get owner's Discord" sees the seller's username.
-- **Sellers** may get a direct message with your username if you press that button on their listing.
+- **Vanity Market staff** see each new listing, its pictures, the seller's username and user ID, and the name of the server it came from in a private review channel.
+- **Members of every server with the bot** can see approved listings and their pictures. Anyone who presses "Get owner's Discord" sees the seller's username.
+- **Sellers** may get a direct message with your username and the name of the server you are in if you press that button on their listing.
 - **Discord** handles every command, message and picture under its own privacy policy.
 
 We may also share information if the law requires it.
@@ -36,12 +40,13 @@ We may also share information if the law requires it.
 
 Listing information is stored on a computer controlled by the server owner. We limit who can use it, but no storage is completely secure.
 
-When a listing is sold, rejected or taken down, the bot deletes its saved copies of the pictures. The listing details and the seller's user ID are kept as a record until they are deleted on request or no longer needed. Messages in the staff review channel, including pictures, stay on Discord until staff delete them.
+When a listing is sold, rejected or taken down, the bot deletes its saved copies of the pictures. The listing details and the seller's user ID are kept as a record until you delete them or they are no longer needed. Messages in the staff review channel, including pictures, stay on Discord until staff delete them.
 
 ## Your choices
 
 - Take down your own listing at any time with `/mylistings`.
-- Ask us for a copy of your information, or ask us to correct or delete it.
+- Delete your listings and their saved details at any time with `/deletemydata`. If you are blocked, we keep your user ID so the block keeps working.
+- Ask us for a copy of your information, or ask us to correct it or delete anything left in the staff channel.
 
 To make a request, open a ticket in the Vanity Market server or message the server owner on Discord. We may need to confirm that you own the Discord account. You may have more rights depending on where you live.
 
