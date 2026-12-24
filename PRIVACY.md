@@ -26,6 +26,8 @@ This policy explains what the Vanity Market Discord bot ("the bot") collects and
 
 **If you only browse:** the bot does not save your searches or your user ID.
 
+**If you open a link to another site,** such as G2G or PlayerAuctions: the bot can't see that you did. That site's own privacy policy applies there.
+
 The bot reads what you type in its direct messages, and what middlemen type in its middleman channels. Discord also sends it other messages from the servers it is in, but it ignores those and doesn't save them. It never asks for passwords, sign-in codes or payment details, so please don't put them in a listing or a chat.
 
 ## How it is used

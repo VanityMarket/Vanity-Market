@@ -8,6 +8,10 @@ These terms cover the Vanity Market Discord bot ("the bot"), run by the owner of
 
 The bot runs one shared market across every Discord server it has been added to. It lets members list Call of Duty: Mobile accounts, search listings, and talk to the person who posted one through the bot's direct messages. It doesn't take payments, hold money, or transfer accounts. Any deal is between the buyer and the seller, and we are not a party to it.
 
+## Accounts on other sites
+
+The bot can also show accounts that are for sale on other sites, such as G2G and PlayerAuctions, with a link to each one. Vanity Market doesn't sell those accounts, hasn't checked them, and isn't paid for the links. If you buy one, your deal is with that site and its seller, under that site's own terms. Our staff and middlemen aren't part of it.
+
 ## Risks you accept
 
 - **Account sales are against the game's terms.** The publisher can suspend or ban an account that has been sold, at any time and without a refund.
@@ -64,7 +68,7 @@ As far as the law allows, we are not responsible for losses that come from using
 
 ## Not affiliated
 
-The bot is not affiliated with or endorsed by Discord, Activision, or anyone else involved in making or publishing Call of Duty: Mobile.
+The bot is not affiliated with or endorsed by Discord, G2G, PlayerAuctions, Activision, or anyone else involved in making or publishing Call of Duty: Mobile.
 
 ## Changes and contact
 
